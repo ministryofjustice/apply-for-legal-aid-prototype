@@ -10,6 +10,9 @@ updates:
       time: "03:00"
       timezone: Europe/London
     groups:
+      design-systems:
+        patterns:
+          - "*frontend"
       npm:
         patterns:
           - "*"
