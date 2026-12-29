@@ -9,22 +9,22 @@
     "@govuk-prototype-kit/common-templates": "3.0.1",
     "@govuk-prototype-kit/step-by-step": "3.0.0",
     "@ministryofjustice/frontend": "^11.1.0",
-    "@x-govuk/govuk-prototype-components": "^6.0.0",
+    "@x-govuk/govuk-prototype-components": "^6.0.1",
     "accessible-autocomplete": "^3.0.2",
     "axios": "^1.22.0",
     "govuk-frontend": "^6.6.0",
-    "govuk-prototype-kit": "14.0.5",
+    "govuk-prototype-kit": "14.0.6",
     "jquery": "4.1.0",
     "notifications-node-client": "8.5.0"
   },
   "devDependencies": {
     "follow-redirects": ">=1.16.3",
-    "minimatch": ">=11.0.11",
-    "qs": "^6.17.1"
+    "minimatch": ">=11.0.21",
+    "qs": "^6.17.2"
   },
   "resolutions": {
     "follow-redirects": ">=1.16.3",
-    "minimatch": ">=11.0.11",
-    "qs": "^6.17.1"
+    "minimatch": ">=11.0.21",
+    "qs": "^6.17.2"
   }
 }
